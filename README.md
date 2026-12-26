@@ -1,8 +1,5 @@
 # Passcraft Desktop
 
-> The first version is not out yet: the commands below work once it is.
-> Die erste Version ist noch nicht erschienen, die Befehle funktionieren erst danach.
-
 Post-quantum password manager for the Mac. It keeps your data on this Mac, in your own iCloud or on
 your own server, always encrypted.
 
