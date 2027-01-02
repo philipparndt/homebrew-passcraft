@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "passcraft" do
-  version "1.1.4"
-  sha256 "b5475292875fa10fb773c036b665d241a9fb2546479edab45e20a59bd7e99ccb"
+  version "1.1.5"
+  sha256 "44fda81c0274d8a03df1aba42289f14d8f9982c18cdaa7a369b5f2c962b3aa21"
 
   url "https://github.com/philipparndt/homebrew-passcraft/releases/download/v#{version}/Passcraft-Desktop-#{version}.dmg"
   name "Passcraft Desktop"
